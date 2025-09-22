@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ALX African Tech Renaissance Showcase</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <img src="logo.png" alt="ALX Logo" width="140" />
+    </div>
+    <nav>
+      <a class="site-link" href="https://alxafrica.com" target="_blank" rel="noopener">
+        alxafrica.com
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>ALX African Tech Renaissance Showcase</h1>
+
+    <section class="card">
+      <form id="registerForm" novalidate>
+        <label for="phone">Mobile Number</label>
+        <input id="phone" name="phone" inputmode="tel" placeholder="+27 71 123 4567" required />
+
+        <label for="talent">Choose Your Creative Tech Area</label>
+        <select id="talent" name="talent" required>
+          <option value="">-- Select an option --</option>
+          <option value="Graphic Design">Graphic Design</option>
+          <option value="Content Creation">Content Creation</option>
+          <option value="Music & Audio Production">Music & Audio Production</option>
+          <option value="AI for Creatives">AI for Creatives</option>
+        </select>
+
+        <button type="submit" id="registerBtn">Register</button>
+      </form>
+      <div id="formMsg" class="message hidden"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
